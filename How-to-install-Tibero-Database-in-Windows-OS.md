@@ -17,7 +17,7 @@ Tibero (ทิเบอร์โร หรือ ทิเบโร) เป็�
    
 โดยสามารถแสดงเป็นแผนผังอย่างง่ายได้ดังนี้   
    
-![Tibero step to installation](./img/step-to-install.png)
+![Tibero step to installation](https://github.com/thekung/tibero-database/blob/main/img/step-to-install.png)
    
 ### เตรียมเครื่องที่ต้องการติดตั้ง
 ในตัวอย่างนี้ผู้เขียนได้ใช้ระบบปฏิบัติการเป็น Windows 10 และติดตั้ง Java Runtime เรียบร้อยแล้ว *(การติดตั้ง Java จะติดตั้งตัว SDK หรือเฉพาะตัว Runtime ก็สามารถใช้งานได้)*
